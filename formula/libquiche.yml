@@ -3,6 +3,7 @@ src-url: https://github.com/cloudflare/quiche/archive/refs/tags/0.30.1.tar.gz
 src-sha: c2c55d42677f0f1f42045e4c3e31469dc2107059bb519551b4c1c5a42f662a51
 license: BSD-2-Clause
 dep-pkg: libfontconfig
+dep-upp: perl golang
 bsystem: cargo cmake
 
 prepare: |
