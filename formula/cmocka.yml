@@ -2,8 +2,8 @@ pkgtype: lib
 summary: An elegant unit testing framework for C with support for mock objects
 web-url: https://cmocka.org/
 git-url: https://git.cryptomilk.org/projects/cmocka.git
-src-url: https://gitlab.com/cmocka/cmocka/-/archive/cmocka-2.0.2/cmocka-cmocka-2.0.2.tar.gz
-src-sha: bba20112c8293d938b24dd1ca701389a9cf0f2143e8f8e8365e55359637cd2a9
+src-url: https://gitlab.com/cmocka/cmocka/-/archive/cmocka-2.0.3/cmocka-cmocka-2.0.3.tar.gz
+src-sha: 7c67b9d165e3afaf1893ef7f098c77435af414e881973926fcbf4e8f2c1b3722
 license: Apache-2.0
 
 install: |
