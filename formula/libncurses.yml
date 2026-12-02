@@ -69,6 +69,10 @@ dotweak: |
         ln -s "${item}w$SHARED_LIBRARY_SUFFIX" "lib/${item}$SHARED_LIBRARY_SUFFIX"
     done
 
+    if [ "$TARGET_PLATFORM_NAME" = linux ] ; then
+        ln -s libncurses.a lib/libtinfo.a
+    fi
+
     ln -s libncurses++w.a lib/libncurses++.a
 
     ln -s ncursesw.pc lib/pkgconfig/ncurses.pc
