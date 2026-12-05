@@ -1,7 +1,7 @@
 pkgtype: lib
 summary: Network related modules for glib
-src-url: https://download.gnome.org/sources/glib-networking/2.80/glib-networking-2.80.1.tar.xz
-src-sha: b80e2874157cd55071f1b6710fa0b911d5ac5de106a9ee2a4c9c7bee61782f8e
+src-url: https://download.gnome.org/sources/glib-networking/2.90/glib-networking-2.90.1.tar.xz
+src-sha: ea95636590098355a05e3027579dba1a9a950b05e456b2488ea03d82e4b6c18a
 license: LGPL-2.1-or-later
 dep-pkg: gsettings-desktop-schemas libopenssl
 install: |
