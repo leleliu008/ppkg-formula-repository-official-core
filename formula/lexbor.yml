@@ -1,6 +1,6 @@
 summary: A fast embeddable web browser engine written in C with no dependencies
 web-url: https://lexbor.com/
-src-url: https://github.com/lexbor/lexbor/archive/refs/tags/v2.3.0.tar.gz
-src-sha: 522ad446cd01d89cb870c6561944674e897f8ada523f234d5be1f8d2d7d236b7
+src-url: https://github.com/lexbor/lexbor/archive/refs/tags/v3.0.1.tar.gz
+src-sha: 08ce3d18efdd09b8b3488779b97509f83cc181e09a5a4cd8162ac08d77266600
 license: Apache-2.0
 bsystem: cmake
