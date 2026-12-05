@@ -1,6 +1,6 @@
 summary: GNU troff text-formatting system
-src-url: https://ftp.gnu.org/gnu/groff/groff-1.23.0.tar.gz
-src-sha: 6b9757f592b7518b4902eb6af7e54570bdccba37a871fddb2d30ae3863511c13
+src-url: https://ftp.gnu.org/gnu/groff/groff-1.25.0.tar.gz
+src-sha: 24d103a07eb79e418963bce206c8771b649871f83bda2fd4c2e65529c1c56921
 license: GPL-3.0-or-later
 dep-upp: gawk gm4 bison texinfo
 dep-pkg: libuchardet
