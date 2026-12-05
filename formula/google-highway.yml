@@ -1,6 +1,6 @@
 summary: Performance-portable, length-agnostic SIMD with runtime dispatch
-src-url: https://github.com/google/highway/archive/refs/tags/1.0.3.tar.gz
-src-sha: 566fc77315878473d9a6bd815f7de78c73734acdcb745c3dde8579560ac5440e
+src-url: https://github.com/google/highway/archive/refs/tags/1.4.0.tar.gz
+src-sha: e72241ac9524bb653ae52ced768b508045d4438726a303f10181a38f764a453c
 license: Apache-2.0
 install: |
     cmakew \
