@@ -1,6 +1,6 @@
 summary: A TCP, UDP, and SCTP network bandwidth measurement tool
-src-url: https://github.com/esnet/iperf/releases/download/3.18/iperf-3.18.tar.gz
-src-sha: c0618175514331e766522500e20c94bfb293b4424eb27d7207fb427b88d20bab
+src-url: https://github.com/esnet/iperf/releases/download/3.22.1/iperf-3.22.1.tar.gz
+src-sha: de018b5252e2a7068c89fac8b35a295d83334f2b7814aa9532a2a8107b04a4a9
 license: BSD-3-Clause
 dep-pkg: libopenssl
 install: configure --with-openssl="$libopenssl_INSTALL_DIR"
