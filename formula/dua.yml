@@ -1,6 +1,6 @@
 summary: View disk space usage and delete unwanted data, fast
-src-url: https://github.com/Byron/dua-cli/archive/refs/tags/v3.0.3.tar.gz
-src-sha: e1918a15a39ec1f25a2f16f8395512b21025221ff9b0a5ba9bb8eb6b17a4178a
+src-url: https://github.com/Byron/dua-cli/archive/refs/tags/v3.1.1.tar.gz
+src-sha: 772c589e0c7b016446b2261849d4b9d629197bd37193d2ca62935f145a54143a
 license: MIT
 bsystem: cargo
 
