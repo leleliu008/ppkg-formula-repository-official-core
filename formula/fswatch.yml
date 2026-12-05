@@ -1,5 +1,5 @@
 summary: Monitor a directory for changes and run a shell command
-src-url: https://github.com/emcrisostomo/fswatch/releases/download/1.17.1/fswatch-1.17.1.tar.gz
-src-sha: c38e341c567f5f16bfa64b72fc48bba5e93873d8572522e670e6f320bbc2122f
+src-url: https://github.com/emcrisostomo/fswatch/releases/download/1.22.0/fswatch-1.22.0.tar.gz
+src-sha: fa6e2becba0a629964b466b39c5997e72d8a6da40d82b88190aae7359065c758
 license: GPL-3.0-or-later
 bsystem: configure
