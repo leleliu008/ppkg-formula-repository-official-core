@@ -1,5 +1,5 @@
 summary: A simple terminal UI for git commands
-src-url: https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.41.0.tar.gz
-src-sha: f2176fa253588fe4b7118bf83f4316ae3ecb914ae1e99aad8c474e23cea49fb8
+src-url: https://github.com/jesseduffield/lazygit/archive/refs/tags/v0.67.0.tar.gz
+src-sha: 759a1dc5163db5ce86dbeff9eb5b9bd9c38304ba65e9e6733af533f1671f07fd
 license: MIT
 install: gow -mod vendor -X main.version=$PACKAGE_VERSION -X main.buildSource=ppkg -X main.date=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
