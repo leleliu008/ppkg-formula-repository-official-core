@@ -1,6 +1,6 @@
 summary: Multi-platform, multi-architecture disassembly framework
 web-url: https://www.capstone-engine.org/
-src-url: https://github.com/capstone-engine/capstone/archive/refs/tags/5.0.1.tar.gz
-src-sha: 2b9c66915923fdc42e0e32e2a9d7d83d3534a45bb235e163a70047951890c01a
+src-url: https://github.com/capstone-engine/capstone/archive/refs/tags/5.0.9.tar.gz
+src-sha: 0619da31af08152600af95c481527ef6d756c0a8404fca7544a4fdf6dfc2c0f9
 license: BSD-3-Clause
 install: cmakew -DCAPSTONE_BUILD_TESTS=OFF -DCAPSTONE_BUILD_STATIC_RUNTIME=ON -DBUILD_SHARED_LIBS=OFF
