@@ -1,6 +1,6 @@
 summary: Terminal JSON viewer
 web-url: https://fx.wtf
-src-url: https://github.com/antonmedv/fx/archive/refs/tags/35.0.0.tar.gz
-src-sha: 5ab642bb91ad9c1948de1add2d62acec22d82398e420957c191c1549999eb351
+src-url: https://github.com/antonmedv/fx/archive/refs/tags/40.0.2.tar.gz
+src-sha: 1bfb6664c0adba8ff12618e7dd9334921f3c9e5e41c7724027c0949fce826347
 license: MIT
 bsystem: go
