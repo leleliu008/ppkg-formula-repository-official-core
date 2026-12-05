@@ -1,7 +1,7 @@
 summary: Language server for the Go language
 web-url: https://github.com/golang/tools/tree/master/gopls
-src-url: https://github.com/golang/tools/archive/refs/tags/gopls/v0.16.1.tar.gz
-src-sha: 0805bb9d3bfa51334b4d45a3182daea3e77ecbe27f4ddc672841ec72f63ed20a
+src-url: https://github.com/golang/tools/archive/refs/tags/gopls/v0.24.0.tar.gz
+src-sha: 5ecc22f581cafe4039873e2f28e0d045efecfb0dfc6ea51ee1345daa694cb6a9
 license: BSD-3-Clause
 bscript: gopls
 bsystem: go
