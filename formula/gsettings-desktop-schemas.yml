@@ -1,7 +1,7 @@
 pkgtype: lib
 summary: GSettings schemas for desktop components
-src-url: https://download.gnome.org/sources/gsettings-desktop-schemas/48/gsettings-desktop-schemas-48.0.tar.xz
-src-sha: e68f155813bf18f865a8b2c8e9d473588b6ccadcafbb666ab788857c6c2d1bd3
+src-url: https://download.gnome.org/sources/gsettings-desktop-schemas/51/gsettings-desktop-schemas-51.0.tar.xz
+src-sha: 1e2419a5f21d26c324b28ae1c00e29e9175e8b596fff385a04c2172b36652226
 license: LGPL-2.1-or-later
 dep-pkg: glib
 install: mesonw -Dintrospection=false
