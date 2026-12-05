@@ -1,6 +1,6 @@
 summary: A command-line interface that brings github.com functionality to your terminal
-src-url: https://github.com/cli/cli/archive/refs/tags/v2.104.0.tar.gz
-src-sha: 779060cbdc5a354fa2fc8afb56e9277f64a29ac599daefd941558356509081e4
+src-url: https://github.com/cli/cli/archive/refs/tags/v2.106.1.tar.gz
+src-sha: d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544
 license: MIT
 install: |
     gow -X github.com/cli/cli/internal/build.Date=$(date +%Y-%m-%d) \
