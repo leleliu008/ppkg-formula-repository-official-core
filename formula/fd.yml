@@ -1,6 +1,6 @@
 summary: A simple, fast and user-friendly alternative to find(1)
-src-url: https://github.com/sharkdp/fd/archive/refs/tags/v10.5.0.tar.gz
-src-sha: e6d9e90730bf316101691e49d59cc02565278dc3779d33a77423801569484851
+src-url: https://github.com/sharkdp/fd/archive/refs/tags/v10.5.2.tar.gz
+src-sha: 8991b6504cac33c00528050622dfe3f2a0db1be1a6faf99f69b46d1a8f737dc5
 license: Apache-2.0
 dep-upp: gmake
 bsystem: cargo
