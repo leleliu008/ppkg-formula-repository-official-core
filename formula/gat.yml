@@ -1,5 +1,5 @@
 summary: Cat alternative written in Go
-src-url: https://github.com/koki-develop/gat/archive/refs/tags/v0.17.0.tar.gz
-src-sha: 62c7509bee419f81af5d2f856f17ec98d65dd12212b3e361806cb2b6a22233b6
+src-url: https://github.com/koki-develop/gat/archive/refs/tags/v0.32.0.tar.gz
+src-sha: be95ce5d07d23b036b48a600467aa4d1f67894bcbde414fb720daae749609f46
 license: MIT
 install: gow -X github.com/koki-develop/gat/cmd.version=v$PACKAGE_NAME
