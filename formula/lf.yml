@@ -1,5 +1,5 @@
 summary: Terminal file manager
-src-url: https://github.com/gokcehan/lf/archive/r26.tar.gz
-src-sha: dccd1ad67d2639e47fe0cbc93d74f202d6d6f0c3759fb0237affb7b1a2b1379e
+src-url: https://github.com/gokcehan/lf/archive/refs/tags/r42.tar.gz
+src-sha: 7a8f7c2c86419270b713b6235dced7b9d0e68732e74a1e0f375f774fff4023ca
 license: MIT
 install: gow -X main.gVersion=$PACKAGE_VERSION && run install_mans lf.1
