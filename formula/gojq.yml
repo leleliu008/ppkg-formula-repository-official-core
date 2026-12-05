@@ -1,5 +1,5 @@
 summary: jq implementation in golang
-src-url: https://github.com/itchyny/gojq/archive/refs/tags/v0.12.19.tar.gz
-src-sha: d6c6ecf8b7d9ed892216aee61101e8bc45359dc63d5ba3ab596922c4ea11e1ab
+src-url: https://github.com/itchyny/gojq/archive/refs/tags/v0.12.20.tar.gz
+src-sha: 7a52db203c779c88eea3ad70d6e7f10daac804e0def4198a5766a41bf6f00141
 license: MIT
 install: gow -X github.com/itchyny/gojq/cli.revision=b7ebffbfc038677520df0bae4c8c2d877f88ffea ./cmd/gojq
