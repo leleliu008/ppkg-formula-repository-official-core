@@ -1,6 +1,6 @@
 summary: Heavily optimized DEFLATE/zlib/gzip compression and decompression
-src-url: https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.21.tar.gz
-src-sha: 50827d312c0413fbd41b0628590cd54d9ad7ebf88360cba7c0e70027942dbd01
+src-url: https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.27.tar.gz
+src-sha: ba2050017be82bac2b18b0bb0e27f1991fc2365cbe5ad5582e05371c617ab1cb
 license: MIT
 
 install: |
