@@ -1,5 +1,5 @@
 summary: A fast and lightweight GIF encoder written in C
-src-url: https://github.com/dloebl/cgif/archive/refs/tags/v0.5.0.tar.gz
-src-sha: d6cb312c7da2c6c9f310811aa3658120c0316ba130c48a012e7baf3698920fe9
+src-url: https://github.com/dloebl/cgif/archive/refs/tags/v0.5.4.tar.gz
+src-sha: 83a70a15bc2da41f081a44ebc58ee48e2e1d524a6d3fdb4a24064afa08d5ad4d
 license: MIT
 install: mesonw -Dtests=false
