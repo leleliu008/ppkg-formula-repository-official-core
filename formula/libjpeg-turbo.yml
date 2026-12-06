@@ -1,7 +1,7 @@
 summary: A high-performance JPEG image codec that uses SIMD instructions (MMX, SSE2, AVX2, Neon, AltiVec) to accelerate baseline JPEG compression and decompression
 web-url: https://www.libjpeg-turbo.org/
-src-url: https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.1.4.1/libjpeg-turbo-3.1.4.1.tar.gz
-src-sha: ecae8008e2cc9ade2f2c1bb9d5e6d4fb73e7c433866a056bd82980741571a022
+src-url: https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.1/libjpeg-turbo-3.2.1.tar.gz
+src-sha: c27ad72a68da151177929aa969ae773a2da5ac2af9ce946079314fdac8cece7f
 license: IJG
 dep-upp: nasm
 
