@@ -1,6 +1,6 @@
 summary: implements the zlib (RFC 1950) and Deflate (RFC 1951) compressed data format specification standards
-src-url: https://github.com/richgel999/miniz/archive/refs/tags/2.2.0.tar.gz
-src-sha: bd1136d0a1554520dcb527a239655777148d90fd2d51cf02c36540afc552e6ec
+src-url: https://github.com/richgel999/miniz/archive/refs/tags/3.1.2.tar.gz
+src-sha: 98468f8924934b723276680f85238b6c78bf1f8b49b4459cc9b7214a20e2e9fb
 
 dopatch: gsed -i 's|${CMAKE_INSTALL_DATADIR}/pkgconfig|${CMAKE_INSTALL_LIBDIR}/pkgconfig|' CMakeLists.txt
 
