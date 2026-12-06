@@ -1,7 +1,7 @@
 summary: http_parser replacement
 web-url: https://llhttp.org/
-src-url: https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.4.3.tar.gz
-src-sha: 1eb813c7437b31a87496a1cd3ed79f00746720f5e7e29c79b42c02cb69f36c39
+src-url: https://github.com/nodejs/llhttp/archive/refs/tags/release/v9.5.0.tar.gz
+src-sha: 956d68fbe263eecd774aadc4e8880fdb380526f712745ab4ee1402d251a3b362
 license: MIT
 
 dopatch: gsed -i '/cmake_minimum_required/c cmake_minimum_required(VERSION 3.15.0)' CMakeLists.txt
