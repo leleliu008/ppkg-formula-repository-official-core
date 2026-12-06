@@ -1,7 +1,7 @@
 summary: A highly flexible and configurable library to parse and manage key=value configuration files
 web-url: https://opensuse.github.io/libeconf/
-src-url: https://github.com/openSUSE/libeconf/archive/refs/tags/v0.7.7.tar.gz
-src-sha: d340187f0bba5d2c5fdc9dd6486a83432c4504cb7cc0e1a172ccb112591aee35
+src-url: https://github.com/openSUSE/libeconf/archive/refs/tags/v0.8.8.tar.gz
+src-sha: 5a11e1153a9b1d8c0b514d9c341b7509c35ebc2a5b2dcfdff82b925a46b6bbd9
 license: MIT
 install: cmakew 2
 prepare: gsed -i 's|SHARED||' lib/CMakeLists.txt
