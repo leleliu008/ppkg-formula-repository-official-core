@@ -1,7 +1,7 @@
 pkgtype: lib
 summary: A compact general purpose allocator with excellent performance
-src-url: https://github.com/microsoft/mimalloc/archive/refs/tags/v2.1.7.tar.gz
-src-sha: 0eed39319f139afde8515010ff59baf24de9e47ea316a315398e8027d198202d
+src-url: https://github.com/microsoft/mimalloc/archive/refs/tags/v3.7.2.tar.gz
+src-sha: 17dc88504eeb6afd06608fb3ee9ded73e1b482a8a606fbccf195a0fd3200b7eb
 license: MIT
 install: |
     cmakew \
