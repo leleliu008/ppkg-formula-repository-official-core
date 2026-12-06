@@ -1,7 +1,7 @@
 summary: Library and utility to talk to iBoot/iBSS via USB
 web-url: https://www.libimobiledevice.org
-src-url: https://github.com/libimobiledevice/libirecovery/releases/download/1.2.0/libirecovery-1.2.0.tar.bz2
-src-sha: 74448348f8a68b654015fe1952fdc4e0781db20dcf4e1d85ec97d6f91e95eb14
+src-url: https://github.com/libimobiledevice/libirecovery/releases/download/1.4.0/libirecovery-1.4.0.tar.bz2
+src-sha: ea358430fdcedc00ae7d5764b3d03737f7345c91364fb91271bc6ceeee5d9cac
 license: LGPL-2.1-only
 dep-pkg: libimobiledevice-glue libusb libreadline
 bsystem: configure
