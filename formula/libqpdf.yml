@@ -1,6 +1,6 @@
 summary: C++ library that performs content-preserving transformations on PDF files
-src-url: https://github.com/qpdf/qpdf/releases/download/v11.9.1/qpdf-11.9.1.tar.gz
-src-sha: 2ba4d248f9567a27c146b9772ef5dc93bd9622317978455ffe91b259340d13d1
+src-url: https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz
+src-sha: c65364f01a47bdbbe3347288fcb47974138192b780827ef815fc677429733563
 license: Apache-2.0
 dep-pkg: libjpeg-turbo libopenssl libz
 
