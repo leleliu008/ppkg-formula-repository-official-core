@@ -1,7 +1,7 @@
 summary: Library for reading RAW files from digital photo cameras
 web-url: https://www.libraw.org/
-src-url: https://www.libraw.org/data/LibRaw-0.21.2.tar.gz
-src-sha: fe7288013206854baf6e4417d0fb63ba4ed7227bf36fff021992671c2dd34b03
+src-url: https://www.libraw.org/data/LibRaw-0.22.3.tar.gz
+src-sha: 789f3c33466210a1a0907f747a97c715d21bbf4af712f257fcbbd90111b227e4
 license: LGPL-2.1-only
 dep-pkg: libjasper liblcms2 libz
 dep-upp: libtool
