@@ -1,8 +1,8 @@
 summary: Cryptographic algorithms and formats library in C++
 git-url: https://github.com/randombit/botan
 web-url: https://botan.randombit.net/
-src-url: https://botan.randombit.net/releases/Botan-3.4.0.tar.xz
-src-sha: 71843afcc0a2c585f8f33fa304f0b58ae4b9c5d8306f894667b3746044277557
+src-url: https://botan.randombit.net/releases/Botan-3.14.1.tar.xz
+src-sha: 5b85cba0f014d344eb8e9919aee0a3bdc31e16acb05816410025be9bee1e0930
 license: BSD-2-Clause
 dep-pkg: libsqlite3 libbz2 libz
 dep-upp: python3
