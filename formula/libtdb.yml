@@ -1,7 +1,7 @@
 summary: Trivial DataBase, by the Samba project
 web-url: https://tdb.samba.org/
-src-url: https://www.samba.org/ftp/tdb/tdb-1.4.13.tar.gz
-src-sha: 5ee276e7644d713e19e4b6adc00b440afb5851ff21e65821ffaed89e15a5e167
+src-url: https://www.samba.org/ftp/tdb/tdb-1.4.15.tar.gz
+src-sha: fba09d8df1f1b9072aeae8e78b2bd43c5afef20b2f6deefa633aa14a377a8dd2
 license: GPL-3.0-or-later
 dep-upp: python3
 install: |
