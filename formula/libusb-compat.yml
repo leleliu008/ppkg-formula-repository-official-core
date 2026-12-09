@@ -1,7 +1,7 @@
 summary: Library for USB device access
 web-url: https://libusb.info/
-src-url: https://downloads.sourceforge.net/project/libusb/libusb-compat-0.1/libusb-compat-0.1.8/libusb-compat-0.1.8.tar.bz2
-src-sha: b692dcf674c070c8c0bee3c8230ce4ee5903f926d77dc8b968a4dd1b70f9b05c
+src-url: https://downloads.sourceforge.net/project/libusb/libusb-compat-0.1/libusb-compat-0.1.9/libusb-compat-0.1.9.tar.bz2
+src-sha: 179d934676ad3bd172a5a37cf5c6351b8e9d7816feb3029252e79b30a518a3be
 dep-pkg: libusb
 dep-upp: libtool
 bsystem: configure
