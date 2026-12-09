@@ -1,6 +1,6 @@
 summary: OCR (Optical Character Recognition) engine
-src-url: https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.1.tar.gz
-src-sha: a7a3f2a7420cb6a6a94d80c24163e183cf1d2f1bed2df3bbc397c81808a57237
+src-url: https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.5.tar.gz
+src-sha: b02cf6f37cfc95be5bf7e4b2d39e51997b1ac41f7beb4e2bd16777bb67561c79
 license: Apache-2.0
 dep-pkg: libleptonica
 
