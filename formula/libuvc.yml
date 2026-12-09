@@ -1,6 +1,6 @@
 summary: Cross-platform library for USB video devices
-src-url: https://github.com/libuvc/libuvc/archive/v0.0.7.tar.gz
-src-sha: 7c6ba79723ad5d0ccdfbe6cadcfbd03f9f75b701d7ba96631eb1fd929a86ee72
+src-url: https://github.com/libuvc/libuvc/archive/refs/tags/v0.0.9.tar.gz
+src-sha: 825775b21b8558ac2afcbc2561ab1e5081898c9b0296673fcaa7cabb6e94078e
 license: BSD-3-Clause
 dep-pkg: libusb
 install: cmakew -DBUILD_TEST=OFF -DBUILD_EXAMPLE=OFF
