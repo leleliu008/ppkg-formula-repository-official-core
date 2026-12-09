@@ -1,6 +1,6 @@
 summary: Perceptual video quality assessment based on multi-method fusion
-src-url: https://github.com/Netflix/vmaf/archive/refs/tags/v3.2.0.tar.gz
-src-sha: a28f93f3b4fa65601be324587072e32a6a704a304ba7b1aec9b70b3f709bc1dc
+src-url: https://github.com/Netflix/vmaf/archive/refs/tags/v3.2.1.tar.gz
+src-sha: 5df7386911bc15fd1ca783132528748d219768ae4fc5f8e0b61184f041648092
 license: BSD-2-Clause-Patent
 dep-upp: nasm xxd
 bscript: libvmaf
