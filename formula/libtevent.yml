@@ -1,7 +1,7 @@
 summary: Event system based on the talloc memory management library
 web-url: https://tevent.samba.org
-src-url: https://www.samba.org/ftp/tevent/tevent-0.17.0.tar.gz
-src-sha: 7702fb373b69da2960b86134b6a9ec6fa0b949a01756fec00a4a6a43575c8361
+src-url: https://www.samba.org/ftp/tevent/tevent-0.17.4.tar.gz
+src-sha: ffe5eff04c26fba4f710942635a4e520f9000c96cf1ad0c7cab16a516d93c852
 license: LGPL-3.0-or-later
 dep-pkg: libtalloc cmocka
 dep-upp: python3
