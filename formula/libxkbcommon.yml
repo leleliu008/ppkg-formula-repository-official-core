@@ -1,7 +1,7 @@
 summary: Keyboard handling library
 web-url: https://xkbcommon.org/
-src-url: https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-1.10.0.tar.gz
-src-sha: 0427585a4d6ca17c9fc1ac4b539bf303348e9080af70c5ea402503bc370a9631
+src-url: https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-1.13.3.tar.gz
+src-sha: b50339154ec5351fe985cfa874cd3367e1e656b2688a1f23f3ed856fbb94d6f2
 license: MIT
 dep-upp: gm4 bison
 dep-pkg: libxml2 libx11 xkeyboard-config
