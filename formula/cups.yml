@@ -1,6 +1,6 @@
 summary: Common UNIX Printing System
-src-url: https://github.com/OpenPrinting/cups/releases/download/v2.4.11/cups-2.4.11-source.tar.gz
-src-sha: 9a88fe1da3a29a917c3fc67ce6eb3178399d68e1a548c6d86c70d9b13651fd71
+src-url: https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz
+src-sha: 7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f
 license: Apache-2.0
 dep-pkg: libopenssl libz
 ldflags: -lssl -lcrypto -ldl -lpthread -lz
