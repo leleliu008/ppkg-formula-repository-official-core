@@ -1,0 +1,56 @@
+summary: Cryptography and SSL/TLS Toolkit
+web-url: https://openssl-library.org/
+src-url: https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz
+src-sha: 809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03
+license: Apache-2.0
+dep-upp: perl
+
+prepare: |
+    case "$TARGET_PLATFORM_NAME" in
+        openbsd)
+            gsed -i 's|-Wl,-z,defs||' Configurations/shared-info.pl
+
+            if isCrossBuild ; then
+                export LDFLAGS="$LDFLAGS -fuse-ld=lld"
+                CONFIG_ARGS="$CONFIG_ARGS no-devcryptoeng"
+            fi
+            ;;
+        midnightbsd)
+            gsed -i -e 's|dragonfly|midnightbsd|g' -e 's|DragonFly|MidnightBSD|g' util/perl/OpenSSL/config.pm
+    esac
+
+    unset OS_COMPILER
+
+    if isCrossBuild ; then
+        CMD=./Configure
+
+        case $TARGET_PLATFORM_NAME in
+            linux)
+                case $TARGET_PLATFORM_ARCH in
+                    riscv64) OS_COMPILER='linux64-riscv64' ;;
+                    s390x)   OS_COMPILER='linux64-s390x'   ;;
+                    *)       OS_COMPILER="linux-$TARGET_PLATFORM_ARCH"
+                esac
+                ;;
+            macos)
+                OS_COMPILER="darwin64-$TARGET_PLATFORM_ARCH"
+                ;;
+            *bsd)
+                case $TARGET_PLATFORM_ARCH in
+                    amd64)  OS_COMPILER='BSD-x86_64' ;;
+                    *)      OS_COMPILER="BSD-$TARGET_PLATFORM_ARCH"
+                esac
+        esac
+    else
+        CMD=./config
+    fi
+
+    # https://github.com/openssl/openssl/blob/master/INSTALL.md
+    run "$CMD" no-tests no-ssl3 no-ssl3-method no-zlib --libdir=lib --openssldir=/etc/ssl --prefix="$PACKAGE_INSTALL_DIR" "$OS_COMPILER"
+
+install: |
+    gmakew clean
+    gmakew build_libs
+    gmakew install_dev
+
+dotweak: gsed -i '/Libs:/s|-lcrypto|-lcrypto -lpthread -ldl|' lib/pkgconfig/libcrypto.pc
