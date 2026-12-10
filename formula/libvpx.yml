@@ -1,7 +1,7 @@
 summary: VP8/VP9 video codec
 web-url: https://www.webmproject.org/code/
-src-url: https://github.com/webmproject/libvpx/archive/refs/tags/v1.14.1.tar.gz
-src-sha: 901747254d80a7937c933d03bd7c5d41e8e6c883e0665fadcb172542167c7977
+src-url: https://github.com/webmproject/libvpx/archive/refs/tags/v1.17.0.tar.gz
+src-sha: 1020f184046187baa2985dbde38e0691f49c44088bca7a1842b0236c6081dc0a
 license: BSD-3-Clause
 dep-upp: nasm diffutils perl
 bsystem: gmake
