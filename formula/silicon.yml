@@ -6,3 +6,4 @@ dep-pkg: libharfbuzz
 dep-lib: xcb
 dep-upp: python3
 bsystem: cargo cmake+gmake
+prepare: run cargo update -p onig_sys
