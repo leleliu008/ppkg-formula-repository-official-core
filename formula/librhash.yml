@@ -5,14 +5,6 @@ src-sha: 9f6019cfeeae8ace7067ad22da4e4f857bb2cfa6c2deaa2258f55b2227ec937a
 license: 0BSD
 bsystem: gmake
 
-dep-upp: patch
-dopatch: |
-    [ "$TARGET_PLATFORM_NAME" = linux ] && return 0
-    [ "$TARGET_PLATFORM_NAME" = macos ] && return 0
-    # https://github.com/rhash/RHash/issues/238
-    wfetch https://github.com/rhash/RHash/commit/9ef90b958b7ae50aeeb5c269468034d73d6e2efe.diff
-    patch -p1 < 9ef90b958b7ae50aeeb5c269468034d73d6e2efe.diff
-
 install: |
     run ./configure \
         --cc=$CC \
