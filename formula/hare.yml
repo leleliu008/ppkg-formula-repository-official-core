@@ -7,7 +7,9 @@ dep-pkg: harec
 dep-upp: scdoc
 
 # https://harelang.org/documentation/install/bootstrap.html
-prepare: run ln -s configs/$TARGET_PLATFORM_NAME.mk config.mk
+prepare: |
+    run ln -s configs/$TARGET_PLATFORM_NAME.mk config.mk
+    AS="$(command -v as)"
 
 install: |
     gmakew clean
