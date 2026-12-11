@@ -1,10 +1,6 @@
 summary: Reimplementation of pkg-config
-web-url: http://pkgconf.org
-git-url: https://github.com/pkgconf/pkgconf
-src-url: https://distfiles.ariadne.space/pkgconf/pkgconf-2.5.1.tar.xz
-src-sha: cd05c9589b9f86ecf044c10a2269822bc9eb001eced2582cfffd658b0a50c243
+src-url: https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz
+src-sha: d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4
 license: ISC
-
-install: configure --disable-shared
-
-dotweak: run ln -s pkgconf bin/pkg-config
+bsystem: meson
+dotweak: ln -s pkgconf bin/pkg-config
