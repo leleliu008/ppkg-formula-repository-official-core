@@ -4,6 +4,8 @@ src-sha: 98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821
 license: MIT
 dep-pkg: libiconv libz
 
+dopatch: gsed -i 's|PKG_CONFIG=""|PKG_CONFIG=pkg-config|' configure
+
 install: |
     configure \
         --with-legacy \
