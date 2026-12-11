@@ -79,7 +79,7 @@ install: |
     gmakew -f unix/Makefile clean
     gmakew -f unix/Makefile $TARGET_COMPILE \
         CC="$CC" \
-        AS="$AS" \
+        AS="$CC" \
         LD="'$CC'" \
         STRIP=true \
         LOCAL_UNZIP="'$CFLAGS $CPPFLAGS -include time.h'"
