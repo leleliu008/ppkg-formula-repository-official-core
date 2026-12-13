@@ -1,5 +1,5 @@
 summary: Fly through your shell history
-src-url: https://github.com/cantino/mcfly/archive/refs/tags/v0.9.2.tar.gz
-src-sha: bfb6ca73c6a03047e3c61edf2b3c770e24ddbb0720e2a7dad3ea13a759572bb6
+src-url: https://github.com/cantino/mcfly/archive/refs/tags/v0.9.4.tar.gz
+src-sha: 31cdd76bfab3b05b4873bc20f03eb022e5a5d68f6595bc6df5dd9fce4b519e53
 license: MIT
 bsystem: cargo
