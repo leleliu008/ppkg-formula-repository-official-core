@@ -1,8 +1,8 @@
 pkgtype: lib
 summary: Cryptographic and SSL/TLS library
 web-url: https://tls.mbed.org
-src-url: https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.2/mbedtls-3.6.2.tar.bz2
-src-sha: 8b54fb9bcf4d5a7078028e0520acddefb7900b3e66fec7f7175bb5b7d85ccdca
+src-url: https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-4.3.0/mbedtls-4.3.0.tar.bz2
+src-sha: 1c87cba094cb40f097ebe0eba440a74939b71dab4e1d0d566bc90749ff381d18
 license: Apache-2.0
 dep-upp: python3
 dep-pkg: libz
