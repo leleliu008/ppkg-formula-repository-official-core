@@ -1,8 +1,8 @@
 summary: MP3 player
 git-url: https://github.com/madebr/mpg123
 web-url: https://www.mpg123.de/
-src-url: https://www.mpg123.de/download/mpg123-1.33.0.tar.bz2
-src-sha: 2290e3aede6f4d163e1a17452165af33caad4b5f0948f99429cfa2d8385faa9d
+src-url: https://www.mpg123.de/download/mpg123-1.34.1.tar.bz2
+src-sha: e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
 license: LGPL-2.1-only
 install: |
     configure \
