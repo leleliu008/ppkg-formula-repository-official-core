@@ -9,7 +9,7 @@ dopatch: |
         gsed -i 's|__APPLE__|__FreeBSD__|' lib/c_strtod.c
     fi
 
-dopatch: |
+prepare: |
     if [ "$TARGET_PLATFORM_NAME" = dragonflybsd ] ; then
         export ac_cv_type_cpu_set_t=no
     fi
