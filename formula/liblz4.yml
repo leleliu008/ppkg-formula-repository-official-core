@@ -3,22 +3,9 @@ web-url: http://www.lz4.org/
 src-url: https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz
 src-sha: 683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7
 license: BSD-2-Clause
-bscript: lib
-
-prepare: |
-    case $TARGET_PLATFORM_NAME in
-        linux)
-            TARGET_PLATFORM_UNAME=Linux
-            ;;
-        macos)
-            TARGET_PLATFORM_UNAME=Darwin
-            ;;
-        *)  TARGET_PLATFORM_UNAME=
-    esac
-
-    GMAKE_COMMON_ARGS="V=1 TARGET_OS=$TARGET_PLATFORM_UNAME"
-
+bscript: build/cmake
 install: |
-    gmakew clean   "$GMAKE_COMMON_ARGS"
-    gmakew         "$GMAKE_COMMON_ARGS" BUILD_STATIC=yes BUILD_SHARED=yes PREFIX="$PACKAGE_INSTALL_DIR" PKGCONFIGDIR="$PACKAGE_INSTALL_DIR/lib/pkgconfig"
-    gmakew install "$GMAKE_COMMON_ARGS" BUILD_STATIC=yes BUILD_SHARED=yes PREFIX="$PACKAGE_INSTALL_DIR" PKGCONFIGDIR="$PACKAGE_INSTALL_DIR/lib/pkgconfig"
+    cmakew \
+        -DLZ4_BUILD_CLI=OFF \
+        -DBUILD_STATIC_LIBS=ON \
+        -DBUILD_SHARED_LIBS=ON
