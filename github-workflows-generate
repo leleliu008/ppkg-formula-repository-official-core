@@ -105,7 +105,7 @@ main() {
 
     for x in $AVAILABLE_PACKAGES
     do
-        I=$(expr "$I" + 1)
+        I=$((I + 1))
 
         for y in $YDEPENDED_PACKAGES
         do
@@ -120,10 +120,10 @@ main() {
             NDEPENDED_PACKAGES="$NDEPENDED_PACKAGES $x"
         fi
 
-        K=$(expr "$K" + 1)
+        K=$((K + 1))
 
         if [ "$I" -eq "$AVAILABLE_PACKAGES_COUNT" ] || [ "$K" -eq "$GROUP_SIZE" ] ; then
-            J=$(expr "$J" + 1)
+            J=$((J + 1))
 
             OUTPUT_FILEPATH=".github/workflows/ci$J.yml"
 
