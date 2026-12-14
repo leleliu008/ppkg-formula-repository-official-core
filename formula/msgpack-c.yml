@@ -1,7 +1,7 @@
 summary: Library for a binary-based efficient data interchange format
 web-url: https://msgpack.org/
-src-url: https://github.com/msgpack/msgpack-c/releases/download/c-6.0.0/msgpack-c-6.0.0.tar.gz
-src-sha: 3654f5e2c652dc52e0a993e270bb57d5702b262703f03771c152bba51602aeba
+src-url: https://github.com/msgpack/msgpack-c/releases/download/c-7.0.2/msgpack-c-7.0.2.tar.gz
+src-sha: 6ae50f69612871aa01de76bec904165cd2a2fc30ff9f653f2f60a663c5c1a86c
 license: BSL-1.0
 install: |
     cmakew \
