@@ -1,7 +1,7 @@
 summary: C library of Git core methods that is re-entrant and linkable
 web-url: https://libgit2.github.com
-src-url: https://github.com/libgit2/libgit2/archive/refs/tags/v1.8.7.tar.gz
-src-sha: a548a2209c3e99d6bb685d843396fff3a7d3ffd8340adb5d8851637cfe8cd134
+src-url: https://github.com/libgit2/libgit2/archive/refs/tags/v1.8.8.tar.gz
+src-sha: 7d7fda403c2ede8adc351332725e4ae0fa0aff55b41e30638cd9d03338f7e36f
 dep-pkg: libssh2 libpcre2 libiconv
 license: GPL-2.0-only
 
