@@ -1,7 +1,7 @@
 summary: CLI client for interacting with Incus
 git-url: https://github.com/lxc/incus
 web-url: https://linuxcontainers.org/incus
-src-url: https://linuxcontainers.org/downloads/incus/incus-7.7.tar.xz
-src-sha: e15430899f970472f7abfdf8151edf86d30558df2b39cf1e65aa53b9eb5a7a48
+src-url: https://linuxcontainers.org/downloads/incus/incus-7.8.tar.xz
+src-sha: 522c22e0e8372d0a1c52cc7cdb81af552747582661f5a0cbb4375b97a35c527c
 license: Apache-2.0
 install: gow ./cmd/incus
