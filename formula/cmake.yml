@@ -6,6 +6,20 @@ license: BSD-3-Clause
 dep-pkg: libarchive libcurl libuv libjsoncpp librhash libncurses
 dep-lib: libarchive libcurl
 
+prepare: |
+    case $TARGET_PLATFORM_NAME in
+        macos)
+            export LDFLAGS="$LDFLAGS -framework CoreFoundation -framework SystemConfiguration"
+            ;;
+        netbsd)
+            add_ldflags -lkvm
+
+            # http://mail-index.netbsd.org/pkgsrc-users/2024/12/25/msg040726.html
+            case "$TARGET_PLATFORM_VERS" in
+                9.*) export CXXFLAGS="$CXXFLAGS -D_NETBSD_SOURCE"
+            esac
+    esac
+
 install: |
     cmakew \
         -DBUILD_QtDialog=OFF \
@@ -20,11 +34,3 @@ install: |
         -DCMAKE_USE_SYSTEM_LIBRHASH=ON \
         -DCMAKE_USE_SYSTEM_LIBUV=ON \
         -DCMAKE_USE_SYSTEM_ZLIB=ON
-
-prepare: |
-    # http://mail-index.netbsd.org/pkgsrc-users/2024/12/25/msg040726.html
-    if [ "$TARGET_PLATFORM_NAME" = netbsd ] ; then
-        case "$TARGET_PLATFORM_VERS" in
-            9.*) export CXXFLAGS="$CXXFLAGS -D_NETBSD_SOURCE"
-        esac
-    fi
