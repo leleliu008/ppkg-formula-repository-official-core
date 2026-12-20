@@ -6,7 +6,12 @@ license: OLDAP-2.8
 
 bscript: libraries/liblmdb
 
-dopatch: gsed -i '/ln -s /d' Makefile
+dopatch: |
+    gsed -i '/ln -s /d' Makefile
+
+    if [ "$TARGET_PLATFORM_NAME" = macos ] ; then
+        gsed -i 's|-soname|-install_name|' Makefile
+    fi
 
 install: |
     gmakew clean
