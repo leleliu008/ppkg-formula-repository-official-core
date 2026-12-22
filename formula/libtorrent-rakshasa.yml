@@ -1,6 +1,6 @@
 summary: BitTorrent library with a focus on high performance
-src-url: https://github.com/rakshasa/libtorrent/archive/refs/tags/v0.16.24.tar.gz
-src-sha: 626cb6e7272296e7f52fd2310744e080104cf00fe4562a1c253fe327dcfc401c
+src-url: https://github.com/rakshasa/libtorrent/archive/refs/tags/v0.16.30.tar.gz
+src-sha: 21df14231c433ad8c8191b9aab62f51072aa733ff9b47d8af17a2760a685eb38
 license: GPL-2.0-or-later
 dep-pkg: libcurl
 dep-upp: libtool
