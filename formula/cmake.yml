@@ -18,6 +18,12 @@ prepare: |
             case "$TARGET_PLATFORM_VERS" in
                 9.*) export CXXFLAGS="$CXXFLAGS -D_NETBSD_SOURCE"
             esac
+            ;;
+        openbsd)
+            case $TARGET_PLATFORM_VERS in
+                7.[0-8]) add_ldflags -Wl,--allow-multiple-definition
+            esac
+            ;;
     esac
 
 install: |
