@@ -51,7 +51,7 @@ jobs:
       fail-fast: false
 
       matrix:
-        runner: [macos-26, macos-15]
+        runner: [macos-26, macos-15, macos-26-intel, macos-15-intel]
         pkg: ${{ fromJson(needs.find-changed-packages.outputs.names) }}
 
     runs-on: ${{ matrix.runner }}
