@@ -4,6 +4,7 @@ src-sha: 0d5cd86965f869a26cf64f4b71be7b96f90a3ba8b3d74e27e8e9d9d5550f31ba
 version: 5.3.20
 license: GPL-3.0-or-later
 dep-pkg: libreadline
+ccflags: -std=gnu11
 
 # https://github.com/openwrt/packages/issues/26469
 prepare: export CFLAGS_FOR_BUILD="$CFLAGS_FOR_BUILD -std=gnu11"
