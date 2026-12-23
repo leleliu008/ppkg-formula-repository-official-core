@@ -59,7 +59,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - run: curl -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
+      - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod +x ppkg
 
       - run: ./ppkg setup
@@ -98,7 +98,7 @@ jobs:
       - run: apt -y update
       - run: apt -y install curl
 
-      - run: curl -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
+      - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod +x ppkg
 
       - run: ./ppkg setup
@@ -147,7 +147,7 @@ jobs:
           ./ppkg bundle  ${{ matrix.pkg }} .tar.xz
           EOF
 
-      - run: curl -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
+      - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod a+x ppkg
 
       - id: arch
@@ -159,7 +159,7 @@ jobs:
           esac
           printf 'ARCH=%s\n' "$X" >> "$GITHUB_OUTPUT"
 
-      - run: curl -LO https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.4-base-${{ steps.arch.outputs.ARCH }}.tar.gz
+      - run: curl --fail -LO https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.4-base-${{ steps.arch.outputs.ARCH }}.tar.gz
 
       - run: install -d ubuntu-rootfs
       - run: tar xf ubuntu-base-*.tar.gz -C ubuntu-rootfs
@@ -262,10 +262,10 @@ jobs:
           run ./ppkg bundle  ${{ matrix.pkg }} .tar.xz
           EOF
 
-      - run: curl -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
+      - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod +x ppkg
 
-      - run: curl -LO https://raw.githubusercontent.com/alpinelinux/alpine-chroot-install/master/alpine-chroot-install
+      - run: curl --fail -LO https://raw.githubusercontent.com/alpinelinux/alpine-chroot-install/master/alpine-chroot-install
       - run: chmod +x alpine-chroot-install
 
       - run: |
