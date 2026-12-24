@@ -2,18 +2,14 @@ summary: GNU version of the tar archiving utility
 src-url: https://ftp.gnu.org/gnu/tar/tar-1.35.tar.gz
 src-sha: 14d55e32063ea9526e057fbf35fcabd53378e769787eff7919c3755b02d2b57e
 license: GPL-3.0-or-later
-
+dep-pkg: libiconv
+dep-lib:  -liconv
 dep-upp: patch
+
 dopatch: |
     if [ "$TARGET_PLATFORM_NAME" = openbsd ] ; then
         wfetch https://raw.githubusercontent.com/openbsd/ports/refs/heads/master/archivers/gtar/patches/patch-gnu_fseeko_c
         run patch -p0 -i patch-gnu_fseeko_c
-    fi
-
-prepare: |
-    # https://savannah.gnu.org/bugs/?64441
-    if [ "$TARGET_PLATFORM_NAME" = macos ] || [ "$TARGET_PLATFORM_NAME" = freebsd ] ; then
-        add_ldflags -liconv
     fi
 
 install: |
@@ -24,6 +20,6 @@ install: |
         --without-posix-acls \
         --without-selinux \
         --disable-acl \
-        --disable-gcc-warnings
+        --disable-nls
 
 dotweak: ln -s gtar bin/tar
