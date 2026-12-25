@@ -103,7 +103,8 @@ install -d upgrade/
 
 I=0
 
-for FORMULA_FILENAME in *.yml
+#for FORMULA_FILENAME in *.yml
+for FORMULA_FILENAME in $(ls -1 *.yml | sort -r)
 do
     if [ -L "$FORMULA_FILENAME" ] ; then
         continue
