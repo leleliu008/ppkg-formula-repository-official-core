@@ -6,6 +6,9 @@ license: GPL-2.0-or-later
 dep-pkg: libiconv
 ccflags: -std=gnu11
 
+fix-url: https://gitlab.freedesktop.org/pkg-config/pkg-config/-/commit/29791e4bdab5ac79ec8317fcffabfac11b1c4572.diff
+fix-sha: 65dd145f6a27279fd1e4c334b4747acc9f364e290b07aa5e51b3d8347e800a66
+
 dopatch: gsed -i 's|with_libiconv=maybe|with_libiconv=gnu|g' glib/configure
 
 install: configure --with-internal-glib --disable-host-tool
