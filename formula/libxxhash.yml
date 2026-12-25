@@ -3,6 +3,11 @@ src-url: https://github.com/Cyan4973/xxHash/archive/refs/tags/v0.8.4.tar.gz
 src-sha: 5738270935e7c3d38a79b3adf7c9692566ce7895a25f67de43ad52ab504acd32
 license: BSD-2-Clause
 
+prepare: |
+    if [ "$TARGET_PLATFORM_NAME" = midnightbsd ] ; then
+        gsed -i 's|GNU/kFreeBSD|MidnightBSD|g' Makefile
+    fi
+
 install: |
     gmakew clean
     gmakew install_libxxhash.a install_libxxhash install_libxxhash.includes install_libxxhash.pc PREFIX="$PACKAGE_INSTALL_DIR" CC="$CC" CFLAGS="'$CFLAGS'" CPPFLAGS="'$CPPFLAGS'" LDFLAGS="'$LDFLAGS'" SONAME_FLAGS=-shared AR="$AR" V=1
