@@ -1,6 +1,6 @@
 summary: TOML config file parser and serializer for C++
 web-url: https://marzer.github.io/tomlplusplus/
-src-url: https://github.com/marzer/tomlplusplus/archive/refs/tags/v3.4.0.tar.gz
-src-sha: 8517f65938a4faae9ccf8ebb36631a38c1cadfb5efa85d9a72e15b9e97d25155
+src-url: https://github.com/marzer/tomlplusplus/archive/refs/tags/v3.5.2.tar.gz
+src-sha: d1fda591467cdf06f61ccf977cafca726c23a383445cbf3c41c1ba2457d6af17
 license: MIT
 bsystem: cmake
