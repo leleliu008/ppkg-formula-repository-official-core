@@ -1,5 +1,5 @@
 summary: An opinionated Lua code formatter
-src-url: https://github.com/JohnnyMorganz/StyLua/archive/refs/tags/v0.20.0.tar.gz
-src-sha: f4a27b12669953d2edf55b89cc80381f97a2dfa735f53f95c6ae6015c8c35ffb
+src-url: https://github.com/JohnnyMorganz/StyLua/archive/refs/tags/v2.7.0.tar.gz
+src-sha: 27018cb66367994629a1c223af3ecaec43ca284e0c82bf27f8b8b4c92075e2f0
 license: MPL-2.0
 bsystem: cargo
