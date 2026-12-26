@@ -1,7 +1,7 @@
 summary: List detailed info about USB devices
 web-url: http://www.linux-usb.org/
-src-url: https://mirrors.edge.kernel.org/pub/linux/utils/usb/usbutils/usbutils-018.tar.gz
-src-sha: 0048d2d8518fb0cc7c0516e16e52af023e52b55ddb3b2068a77041b5ef285768
+src-url: https://mirrors.edge.kernel.org/pub/linux/utils/usb/usbutils/usbutils-020.tar.gz
+src-sha: fed292b2a3dce83464ce9e96e7eaf301f58b3bf0104872b6a75edac14c907ff2
 license: GPL-2.0-only GPL-3.0-only
 dep-pkg: libusb
 bsystem: meson
