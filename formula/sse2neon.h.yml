@@ -1,6 +1,6 @@
 summary: Translator from Intel SSE intrinsics to Arm/Aarch64 NEON implementation
-src-url: https://github.com/DLTcollab/sse2neon/archive/refs/tags/v1.7.0.tar.gz
-src-sha: cee6d54922dbc9d4fa57749e3e4b46161b7f435a22e592db9da008051806812a
+src-url: https://github.com/DLTcollab/sse2neon/archive/refs/tags/v1.9.1.tar.gz
+src-sha: 6b70e7cb8c5ce4641002b85deaafe97efdf9ade9b49884edeaf678b35f0e132f
 license: MIT
 binbstd: 1
 install: install_incs sse2neon.h
