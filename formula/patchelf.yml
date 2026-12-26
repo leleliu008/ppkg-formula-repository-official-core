@@ -1,5 +1,5 @@
 summary: A small utility to modify ELF files
-src-url: https://github.com/NixOS/patchelf/releases/download/0.19.1/patchelf-0.19.1.tar.bz2
-src-sha: 2cce01de93653829f6ab68a20c2ec275e1c00a946110704a27e928d2e6e88716
+src-url: https://github.com/NixOS/patchelf/releases/download/0.19.3/patchelf-0.19.3.tar.bz2
+src-sha: 20dbe23e9dbc4ad769078a867ad002c04297a069ff93c95fb72242dd55d4dd6f
 license: GPL-3.0-or-later
 bsystem: configure
