@@ -1,7 +1,7 @@
 summary: A free, secure, portable, extendable, high-performance executable packer for several executable formats
 web-url: https://upx.github.io/
-src-url: https://github.com/upx/upx/releases/download/v4.2.4/upx-4.2.4-src.tar.xz
-src-sha: 5ed6561607d27fb4ef346fc19f08a93696fa8fa127081e7a7114068306b8e1c4
+src-url: https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-src.tar.xz
+src-sha: ece4a0cbbe9b6584de2e39d0d887b3ecdfd1648d5ad8e20266485a76de09c28a
 license: GPL-2.0-or-later
 dep-pkg: libz
 install: |
