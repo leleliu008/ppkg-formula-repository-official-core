@@ -20,9 +20,11 @@ dotweak: |
     gsed -i '$a Requires: libunistring' lib/pkgconfig/libidn2.pc
 
     if [ "$TARGET_PLATFORM_NAME" = openbsd ] ; then
-        SONAME="$("$ELFTOOL" print-soname lib/libidn2.so.4.0)"
+        if [ -f lib/libidn2.so.4.0 ] ; then
+            SONAME="$("$ELFTOOL" print-soname lib/libidn2.so.4.0)"
 
-        if [ -z "$SONAME" ] ; then
-            run patchelf --set-soname libidn2.so.4.0 lib/libidn2.so.4.0
+            if [ -z "$SONAME" ] ; then
+                run patchelf --set-soname libidn2.so.4.0 lib/libidn2.so.4.0
+            fi
         fi
     fi
