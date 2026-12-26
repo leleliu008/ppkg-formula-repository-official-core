@@ -1,5 +1,5 @@
 summary: Simplistic interactive filtering tool
-src-url: https://github.com/peco/peco/archive/refs/tags/v0.5.11.tar.gz
-src-sha: 8e32c8af533e03795f27feb4ee134960611d2fc0266528b1c512a6f1f065b164
+src-url: https://github.com/peco/peco/archive/refs/tags/v0.6.0.tar.gz
+src-sha: 480ba339c5b15ebb9eada276d5e25315ee5c36e878d86dcfc1ea17f54a27197a
 license: MIT
 install: gow cmd/peco/peco.go
