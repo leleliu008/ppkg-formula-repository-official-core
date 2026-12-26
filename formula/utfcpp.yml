@@ -1,6 +1,6 @@
 summary: UTF-8 with C++ in a Portable Way
-src-url: https://github.com/nemtrif/utfcpp/archive/refs/tags/v4.0.6.tar.gz
-src-sha: 6920a6a5d6a04b9a89b2a89af7132f8acefd46e0c2a7b190350539e9213816c0
+src-url: https://github.com/nemtrif/utfcpp/archive/refs/tags/v5.0.1.tar.gz
+src-sha: e9f2bf7fa5f6a0729cbdb9084658951a05016962c223924b956b1f0f1f607942
 license: BSL-1.0
 install: |
     cmakew \
