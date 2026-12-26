@@ -1,5 +1,5 @@
 summary: Modern and pretty fancy file manager for the terminal
-src-url: https://github.com/yorukot/superfile/archive/refs/tags/v1.1.5.tar.gz
-src-sha: 38ecb89048b712d244246c7317115d973c1b56323295e902fbe7e2cc400d9cd6
+src-url: https://github.com/yorukot/superfile/archive/refs/tags/v1.6.1.tar.gz
+src-sha: cdca43cebee4b302104274084d67de31e244b4add39a247a76ab2ae3b255e7d6
 license: MIT
 install: gow -o spf
