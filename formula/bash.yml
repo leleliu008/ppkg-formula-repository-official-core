@@ -6,8 +6,13 @@ license: GPL-3.0-or-later
 dep-pkg: libreadline
 ccflags: -std=gnu11
 
-# https://github.com/openwrt/packages/issues/26469
-prepare: export CFLAGS_FOR_BUILD="$CFLAGS_FOR_BUILD -std=gnu11"
+prepare: |
+    # https://github.com/openwrt/packages/issues/26469
+    export CFLAGS_FOR_BUILD="$CFLAGS_FOR_BUILD -std=gnu11"
+
+    case $TARGET_PLATFORM_NAME in
+        freebsd|openbsd) export bash_cv_getenv_redef=no
+    esac
 
 install: |
     configure \
