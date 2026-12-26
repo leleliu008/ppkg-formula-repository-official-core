@@ -1,7 +1,7 @@
 summary: Text interface for Git repositories
 web-url: https://jonas.github.io/tig
-src-url: https://github.com/jonas/tig/releases/download/tig-2.5.12/tig-2.5.12.tar.gz
-src-sha: 5dda8a098810bb499096e17fc9f69c0a5915a23f46be27209fc8195d7a792108
+src-url: https://github.com/jonas/tig/releases/download/tig-2.6.1/tig-2.6.1.tar.gz
+src-sha: 5adeabdcd93aa0423d618da8b878b53482bef6e0e9e1fe224acc0f18031fe91e
 license: GPL-2.0-or-later
 dep-pkg: libreadline libiconv libpcre2
 bsystem: configure
