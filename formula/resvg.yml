@@ -1,6 +1,6 @@
 summary: A command-line tool to convert SVG to PNG
-src-url: https://github.com/linebender/resvg/archive/refs/tags/v0.48.1.tar.gz
-src-sha: 40dafea6b4b9d01e9d28b6d49f1e912daf3e9055676ad9179a5a2db6e7386945
+src-url: https://github.com/linebender/resvg/archive/refs/tags/v0.51.0.tar.gz
+src-sha: ea1217acbbc07a5260ebf824503cb75d4080493485235cbe67f97e7921b076ba
 license: MPL-2.0
 install: |
     cargow install --path crates/usvg
