@@ -1,7 +1,7 @@
 summary: A set of general-purpose C programming libraries for skarnet.org softwares
 web-url: https://skarnet.org/software/skalibs/
-src-url: https://skarnet.org/software/skalibs/skalibs-2.14.3.0.tar.gz
-src-sha: a14aa558c9b09b062fa16acec623b2c8f93d69f5cba4d07f6d0c58913066c427
+src-url: https://skarnet.org/software/skalibs/skalibs-2.16.0.0.tar.gz
+src-sha: 90a3deda94a40d7d6a4495fe6feaf91c0185e0428d59cbd150a1a468741269aa
 license: ISC
 binbstd: 1
 
