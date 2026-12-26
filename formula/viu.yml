@@ -1,5 +1,5 @@
 summary: A simple terminal image viewer written in Rust
-src-url: https://github.com/atanunq/viu/archive/refs/tags/v1.5.0.tar.gz
-src-sha: 9682be1561f7a128436bd2e45d1f8f7146ca1dd7f528a69bd3c171e4e855474b
+src-url: https://github.com/atanunq/viu/archive/refs/tags/v1.8.0.tar.gz
+src-sha: 4edb8a699533eee0bb2f17ee96d276c43d144ec5b5a3a16c726acaa31d828886
 license: MIT
 bsystem: cargo
