@@ -1,6 +1,6 @@
 summary: Super fast C++ logging library
-src-url: https://github.com/gabime/spdlog/archive/refs/tags/v1.15.2.tar.gz
-src-sha: 7a80896357f3e8e920e85e92633b14ba0f229c506e6f978578bdc35ba09e9a5d
+src-url: https://github.com/gabime/spdlog/archive/refs/tags/v1.17.0.tar.gz
+src-sha: d8862955c6d74e5846b3f580b1605d2428b11d97a410d86e2fb13e857cd3a744
 license: MIT
 dep-pkg: libfmt
 
