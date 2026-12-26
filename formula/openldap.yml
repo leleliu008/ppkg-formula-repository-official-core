@@ -1,7 +1,7 @@
 summary: Open source suite of directory software
 web-url: https://www.openldap.org/software/
-src-url: https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.6.10.tgz
-src-sha: c065f04aad42737aebd60b2fe4939704ac844266bc0aeaa1609f0cad987be516
+src-url: https://www.openldap.org/software/download/OpenLDAP/openldap-release/openldap-2.7.2.tgz
+src-sha: aad731aa22118ff327b9b4ddfc4b6f18ef9476586205da88a532e90940b523d2
 license: OLDAP-2.8
 dep-pkg: libopenssl
 
