@@ -1,5 +1,5 @@
 summary: Unified tool to manage your Rancher server
-src-url: https://github.com/rancher/cli/archive/refs/tags/v2.8.4.tar.gz
-src-sha: f576cb8210544db15f8e7e1a05d2b1ebd5a8d8f76add4067f66169aca86ffd78
+src-url: https://github.com/rancher/cli/archive/refs/tags/v2.16.1.tar.gz
+src-sha: 19f0b01d1d421bae7568e0b49a055fa3d676946eda4a62e52efef75beac6891b
 license: Apache-2.0
 install: gow -X main.VERSION="$PACKAGE_VERSION" -o rancher
