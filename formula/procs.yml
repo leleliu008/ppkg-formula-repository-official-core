@@ -1,5 +1,5 @@
 summary: A modern replacement for ps written in Rust
-src-url: https://github.com/dalance/procs/archive/refs/tags/v0.14.6.tar.gz
-src-sha: 3d5cd529c858ca637b166bac908e0d8429c33bdfa9d8db6282f36d5732e4e30a
+src-url: https://github.com/dalance/procs/archive/refs/tags/v0.14.12.tar.gz
+src-sha: f2fab583fe98a9ae9505c5eecf4f3d9d4ad9bcb5d478a8222d52c87aa1ac602e
 license: MIT
 bsystem: cargo
