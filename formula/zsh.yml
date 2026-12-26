@@ -2,8 +2,8 @@ linkage: shared
 summary: Z Shell
 web-url: https://www.zsh.org
 git-url: https://github.com/zsh-users/zsh
-src-url: https://downloads.sourceforge.net/project/zsh/zsh/5.9/zsh-5.9.tar.xz
-src-sha: 9b8d1ecedd5b5e81fbf1918e876752a7dd948e05c1a0dba10ab863842d45acd5
+src-url: https://downloads.sourceforge.net/project/zsh/zsh/5.9.3/zsh-5.9.3.tar.xz
+src-sha: 460a07591097aab196da8befad6941e9495bd8412d1470e2fc3fac6b74d40c26
 license: MIT-Modern-Variant
 dep-pkg: libncurses libpcre
 
