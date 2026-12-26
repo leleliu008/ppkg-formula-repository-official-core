@@ -1,5 +1,5 @@
 summary: Send emails from your terminal
-src-url: https://github.com/charmbracelet/pop/archive/refs/tags/v0.2.0.tar.gz
-src-sha: 360db66ff46cf6331b2851f53477b7bf3a49303b0b46aaacff3d6c1027bf3f40
+src-url: https://github.com/charmbracelet/pop/archive/refs/tags/v0.5.0.tar.gz
+src-sha: c577d4f3edf403e34832013b79ddc159c1eec938e0bd452b2623c853f752a75c
 license: MIT
 install: gow -X main.Version=$PACKAGE_VERSION
