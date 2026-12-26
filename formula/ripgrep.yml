@@ -1,6 +1,6 @@
 summary: A command-line tool for searching files for a regex pattern
-src-url: https://github.com/BurntSushi/ripgrep/archive/refs/tags/14.1.0.tar.gz
-src-sha: 33c6169596a6bbfdc81415910008f26e0809422fda2d849562637996553b2ab6
+src-url: https://github.com/BurntSushi/ripgrep/archive/refs/tags/16.0.0.tar.gz
+src-sha: 17e7a1a0db80ed9618a0963c7ae4aecb8fce25c70cf7ebed514daf2b38a0d153
 license: Unlicense
 dep-upp: gmake
 bsystem: cargo
