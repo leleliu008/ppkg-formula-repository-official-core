@@ -1,7 +1,7 @@
 summary: Perl compatible regular expressions library with a new API
 web-url: https://www.pcre.org/
-src-url: https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.48/pcre2-10.48.tar.bz2
-src-sha: b6c68fdf6f3ac31388b50aa89ff0fc49c00c987c16e7b5146491d12003f2c8ed
+src-url: https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.50/pcre2-10.50.tar.bz2
+src-sha: 7fab184d17d8f24f52deb4eb3782af7484541913cbc75295c5d292b1cf9e1a1d
 license: BSD-3-Clause
 dep-pkg: libz libbz2 libreadline
 
