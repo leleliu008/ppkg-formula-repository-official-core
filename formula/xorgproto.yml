@@ -1,6 +1,6 @@
 summary: X.Org Protocol Headers
-src-url: https://www.x.org/archive/individual/proto/xorgproto-2025.1.tar.gz
-src-sha: d6f89f65bafb8c9b735e0515882b8a1511e8e864dde5e9513e191629369f2256
+src-url: https://www.x.org/archive/individual/proto/xorgproto-2026.1.tar.gz
+src-sha: 7fa90e48cbaca6bc4c99d176e88c5c147ab0ed42358e14a0869ee9c8a610ae7e
 license: MIT
 dep-pkg: util-macros
 install: configure
