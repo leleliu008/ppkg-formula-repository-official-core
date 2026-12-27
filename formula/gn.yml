@@ -1,8 +1,9 @@
 summary: A meta-build system that generates build files for ninja
 web-url: https://gn.googlesource.com/gn
-git-url: https://github.com/cglogic/gn
-git-ref: refs/tags/v2345
+git-url: https://github.com/gsource-mirror/gn
+git-sha: 938087829fcbcc8fd87835ee301dd522c7637685
 git-nth: 0
+version: 2603
 dep-upp: python3 git
 binbstd: 1
 bsystem: ninja
@@ -22,6 +23,11 @@ dopatch: |
             gsed -i "s|'-Wextra-semi',||" build/gen.py
         fi
     fi
+
+    cat > tools/run_formatter.sh <<EOF
+    #!/bin/sh
+    true
+    EOF
 
 install: |
     run python3 build/gen.py
