@@ -2,8 +2,8 @@ linkage: shared
 summary: Powerful, clean, object-oriented scripting language
 git-url: https://github.com/ruby/ruby
 web-url: https://www.ruby-lang.org/
-src-url: https://cache.ruby-lang.org/pub/ruby/3.4/ruby-3.4.4.tar.gz
-src-sha: a0597bfdf312e010efd1effaa8d7f1d7833146fdc17950caa8158ffa3dcbfa85
+src-url: https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz
+src-sha: b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1
 license: Ruby
 dep-pkg: libz libffi libyaml libopenssl libreadline
 install: configure
