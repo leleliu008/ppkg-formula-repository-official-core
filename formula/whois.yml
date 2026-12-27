@@ -1,6 +1,6 @@
 summary: Lookup tool for domain names and other internet resources
-src-url: https://github.com/rfc1036/whois/archive/refs/tags/v5.6.2.tar.gz
-src-sha: 0773cf51fc9a980af3954fb3859c7673f8bb7901c5be4041a12c926609edeb89
+src-url: https://github.com/rfc1036/whois/archive/refs/tags/v5.6.6.tar.gz
+src-sha: 43d3b3cc64c75e8bd10aee6feff3906e9488ed335076d206e70f3b25bf644969
 license: GPL-2.0-or-later
 dep-pkg: libidn2
 dep-upp: perl
