@@ -4,13 +4,18 @@ src-sha: b95e4909533b5f988c6b5e5539b3b3ddf76e7d7df02ca2e5b5b7d6f62db78e6a
 license: GPL-3.0-or-later
 dep-pkg: libreadline libmpfr
 
+prepare: |
+    if [ "$PACKAGE_CREATE_FULLY_STATICALLY_LINKED_EXECUTABLE" = 1 ] ; then
+        EXTRA_CONFIGURE_ARGS='--disable-extensions'
+    else
+        EXTRA_CONFIGURE_ARGS=
+    fi
+
 install: |
     configure \
-        --with-pic \
-        --with-readline="$libreadline_INSTALL_DIR" \
-        --with-mpfr="$libmpfr_INSTALL_DIR" \
-        --enable-extensions \
-        --enable-lint \
-        --enable-mpfr \
+        $EXTRA_CONFIGURE_ARGS \
+        --disable-nls \
         --disable-pma \
-        --disable-builtin-intdiv0
+        --enable-lint \
+        --with-mpfr="$libmpfr_INSTALL_DIR" \
+        --with-readline="$libreadline_INSTALL_DIR"
