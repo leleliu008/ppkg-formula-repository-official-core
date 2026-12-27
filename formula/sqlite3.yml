@@ -3,7 +3,7 @@ git-url: https://github.com/sqlite/sqlite
 web-url: https://sqlite.org/
 src-url: https://sqlite.org/2026/sqlite-amalgamation-3510200.zip
 src-sha: 6e2a845a493026bdbad0618b2b5a0cf48584faab47384480ed9f592d912f23ec
-version: 3.51.2
+version: 3.55.0
 license: blessing
 dep-pkg: libreadline libz
 
