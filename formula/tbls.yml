@@ -1,6 +1,6 @@
 summary: A CI-Friendly tool for document a database
-src-url: https://github.com/k1LoW/tbls/archive/refs/tags/v1.85.5.tar.gz
-src-sha: b885fd467b83faf6f44aab5a8f402136ed8a17c1bde0ee8fecd6e52d05743822
+src-url: https://github.com/k1LoW/tbls/archive/refs/tags/v1.98.0.tar.gz
+src-sha: c905901730a5f4b6b76e10bf71e1c3260018cfb47b7aa470eea319fd23db38ef
 license: MIT
 
 # https://github.com/goccy/go-graphviz/issues/43
