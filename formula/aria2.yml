@@ -5,6 +5,9 @@ src-sha: 60a420ad7085eb616cb6e2bdf0a7206d68ff3d37fb5a956dc44242eb2f79b66b
 license: GPL-2.0-or-later
 dep-pkg: libcares libssh2 libxml2 libsqlite3
 
+fix-url: https://raw.githubusercontent.com/leleliu008/patches/refs/heads/master/aria2-1.37.0-support-for-openssl-4.patch
+fix-sha: 97c7784eeba35e24bfc309d15b1dc6dfab1655dcd67fc2d03be439d06ad371cf
+
 install: |
     configure \
         --enable-static \
