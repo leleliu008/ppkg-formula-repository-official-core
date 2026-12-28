@@ -1,6 +1,6 @@
 summary: API and commands for processing SPIR-V modules
-src-url: https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/vulkan-sdk-1.4.357.0.tar.gz
-src-sha: d31e7109b6ef3559067e53e520870eafed7c9534d00db9728814b6df03fa4a5e
+src-url: https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz
+src-sha: 0be17a836252c1337b9a9a77a77d3d9fcc7bf6f6c9b13b8c5106639b96a838a7
 license: Apache-2.0
 dep-upp: python3
 dep-pkg: spirv-headers
