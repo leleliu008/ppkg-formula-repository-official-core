@@ -1,9 +1,9 @@
 summary: grpc plugins
 web-url: https://grpc.io
-src-url: https://github.com/grpc/grpc/archive/refs/tags/v1.83.0.tar.gz
-src-sha: 90d453393a9d41215df546103b10b33b9566df79cdf6f49dc67f6c4d044d090d
+git-url: https://github.com/grpc/grpc
+git-tag: v1.85.4
 license: Apache-2.0
-dep-pkg: libprotobuf.a libopenssl libcares libre2
+dep-pkg: libprotobuf.a libopenssl@3 libcares libre2
 
 install: |
     cmakew \
