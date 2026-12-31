@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
@@ -57,7 +57,7 @@ jobs:
     runs-on: ${{ matrix.runner }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - run: curl --fail -LO https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod +x ppkg
@@ -93,7 +93,7 @@ jobs:
     container: ubuntu:${{ matrix.ubuntu-version }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - run: apt -y update
       - run: apt -y install curl
@@ -130,7 +130,7 @@ jobs:
         pkg: ${{ fromJson(needs.find-changed-packages.outputs.names) }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - run: |
           cat > run.sh <<EOF
@@ -206,7 +206,7 @@ jobs:
     container: alpine
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
 
       - run: wget https://raw.githubusercontent.com/leleliu008/ppkg/${{ github.ref_name }}/ppkg
       - run: chmod +x ppkg
