@@ -1,8 +1,8 @@
 pkgtype: lib
 summary: A modern, open source, high-performance remote procedure call (RPC) framework
-web-url: https://grpc.io
-src-url: https://github.com/grpc/grpc/archive/refs/tags/v1.71.0.tar.gz
-src-sha: 0d631419e54ec5b29def798623ee3bf5520dac77abeab3284ef7027ec2363f91
+web-url: https://grpc.io/
+git-url: https://github.com/grpc/grpc
+git-tag: v1.85.4
 license: Apache-2.0
 dep-pkg: libprotobuf libopenssl libcares libre2
 dep-upp: grpc-plugins
@@ -17,9 +17,6 @@ install: |
         -DgRPC_SSL_PROVIDER=package \
         -DgRPC_ZLIB_PROVIDER=package \
         -DgRPC_RE2_PROVIDER=package \
-        -DgRPC_INSTALL=ON \
-        -DgRPC_BUILD_TESTS=OFF \
-        -DgRPC_BUILD_CODEGEN=OFF \
         -DgRPC_BUILD_GRPC_CPP_PLUGIN=OFF \
         -DgRPC_BUILD_GRPC_PHP_PLUGIN=OFF \
         -DgRPC_BUILD_GRPC_NODE_PLUGIN=OFF \
@@ -27,4 +24,7 @@ install: |
         -DgRPC_BUILD_GRPC_PYTHON_PLUGIN=OFF \
         -DgRPC_BUILD_GRPC_CSHARP_PLUGIN=OFF \
         -DgRPC_BUILD_GRPC_OBJECTIVE_C_PLUGIN=OFF \
+        -DgRPC_BUILD_CODEGEN=OFF \
+        -DgRPC_BUILD_TESTS=OFF \
+        -DgRPC_INSTALL=ON \
         -DBUILD_SHARED_LIBS=OFF
